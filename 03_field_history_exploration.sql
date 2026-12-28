@@ -1,0 +1,9 @@
+/* QUE DISPONIBILIDAD TENIA UN PRODUCTO EN EL MOMENTO EN QUE UN CLIENTE REALIZO SU PEDIDO*/
+
+SELECT *
+FROM item_field_history;
+
+DESCRIBE item_field_history;
+DESCRIBE line_items;
+DESCRIBE items;
+
